@@ -1,10 +1,10 @@
 # EDSX CHANGELOG
 
-Last updated: 20261209
+Last updated: 20261106
 
 ---
 
-## Released in 20261209
+## Unreleased
 
 ### Added: the Copperhead
 - An EDOMH Copperhead resolves to EDSY's `MediumSmuggler01`, and EDOMH's names for the Emissions Sink Stabiliser and the FSD Destabiliser Mine Launcher resolve to EDSY's. The Manifest Scan Neutraliser, Scanner Scrambler and size 5 Mk II Cargo Rack resolve on their own names. A cached EDSY database from before the update needs `--refresh-data`.
