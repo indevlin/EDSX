@@ -156,6 +156,21 @@ if [ "$RUN_TESTS" -eq 1 ] && [ "$ONEDIR" -eq 0 ]; then
   [ "$RC" -eq 0 ] || die "Selftest failed with status $RC."
 fi
 
+# ── Name ─────────────────────────────────────────────────────────────────────
+# The loose binary (or -D folder) in dist/ is named EDSX-VERSION-PLATFORM.
+# Runs after packaging, which archives it under its plain name.
+name_binary() {
+  local final="dist/EDSX-${VERSION}-${PLATFORM}"
+  if [ -d dist/EDSX ]; then
+    rm -rf "$final"; mv dist/EDSX "$final"
+  elif [ "$OS" = windows ]; then
+    mv -f dist/EDSX.exe "${final}.exe"; final="${final}.exe"
+  else
+    mv -f dist/EDSX "$final"
+  fi
+  echo "  binary: $final"
+}
+
 # ── Package ──────────────────────────────────────────────────────────────────
 # The binary embeds the CPython runtime and the PyInstaller bootloader, so
 # every archive carries their licence texts.
@@ -220,9 +235,11 @@ EOF
     fi
     cat "EDSX-${VERSION}.sha256" | sed 's/^/  /' )
 
+  name_binary
   say "Done"
   ls -la dist/
 else
+  name_binary
   say "Done"
   ls -la dist/
 fi

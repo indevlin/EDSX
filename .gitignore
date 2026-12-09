@@ -27,3 +27,34 @@ venv/
 .vscode/
 .idea/
 .DS_Store
+
+# ── Secrets ─────────────────────────────────────────────────────────────────────
+.env
+.env.*
+*.pem
+*.key
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pepk
+keystore.properties
+signing.properties
+credentials.json
+*.secret
+*.secrets
+
+# ── Local state ─────────────────────────────────────────────────────────────────
+*.log
+*.tmp
+*.bak
+*.orig
+*.rej
+
+# ── Editors / OS ────────────────────────────────────────────────────────────────
+*.iml
+*.swp
+*.swo
+*~
+Thumbs.db
+desktop.ini

@@ -1,13 +1,24 @@
-# Changelog
+# EDSX CHANGELOG
 
-## [20261106]
+Last updated: 20261106
+
+---
+
+## Unreleased
+
+### Changed: local builds
+- `scripts/build_local.sh` names the binary in `dist/` for the release, `EDSX-<version>-linux-x86_64` or `EDSX-<version>-windows.exe`, after the archive and checksum are made.
+- The release workflow reads this file's `## Released in <version>` sections for the release notes.
+- `.gitignore` covers key material, logs and editor files.
+
+## Released in 20261106
 
 ### Changed
 - The release workflow publishes with the `gh` CLI instead of a
   third-party action, which the `indevlin` organisation does not permit.
 - Comments and docstrings trimmed throughout.
 
-## [20260903a]
+## Released in 20260903a
 
 ### Fixed
 - Slot names are taken from EDSY's `slotnames` overrides where a hull has
@@ -29,7 +40,7 @@
 - `--selftest` covers slot-name overrides and the two corrected modifier
   labels.
 
-## [20260903]
+## Released in 20260903
 
 Initial public release.
 
