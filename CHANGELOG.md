@@ -6,6 +6,9 @@ Last updated: 20261106
 
 ## Unreleased
 
+### Added: the Copperhead
+- An EDOMH Copperhead resolves to EDSY's `MediumSmuggler01`, and EDOMH's names for the Emissions Sink Stabiliser and the FSD Destabiliser Mine Launcher resolve to EDSY's. The Manifest Scan Neutraliser, Scanner Scrambler and size 5 Mk II Cargo Rack resolve on their own names. A cached EDSY database from before the update needs `--refresh-data`.
+
 ### Changed: local builds
 - `scripts/build_local.sh` names the binary in `dist/` for the release, `EDSX-<version>-linux-x86_64` or `EDSX-<version>-windows.exe`, after the archive and checksum are made.
 - The release workflow reads this file's `## Released in <version>` sections for the release notes.

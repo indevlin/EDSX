@@ -1011,6 +1011,11 @@ NAME_ALIASES: dict[str, list[str]] = {
     # The high-capacity racks are branded "Mk II", not "Large".
     "LARGECARGORACK": ["Mk II Cargo Rack"],
 
+    # Law and Disorder: EDOMH's names against EDSY's.
+    "EMISSIONSINKSTABILISER": ["Emissions Sink Stabiliser"],
+    "FRAMESHIFTDRIVEDESTABILISER": ["FSD Destabiliser Mine Launcher"],
+    "FSDDESTABILISER": ["FSD Destabiliser Mine Launcher"],
+
     # EDOMH says "Package"; FDevIDs drops it, EDSY keeps it.
     "GUARDIANSHIELDREINFORCEMENTPACKAGE": [
         "Guardian Shield Reinforcement Package",
@@ -1267,6 +1272,7 @@ SHIP_ALIASES: dict[str, str] = {
     "KESTREL_MK_II": "SmallCombat01_NX",
     "PANTHER_CLIPPER_MK_II": "PantherMkII",
     "TYPE_9_MILITARY": "Type9_Military",
+    "COPPERHEAD": "MediumSmuggler01",
 }
 
 
